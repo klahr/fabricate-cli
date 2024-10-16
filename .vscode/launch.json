@@ -1,0 +1,27 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "Launch",
+			"type": "go",
+			"request": "launch",
+			"mode": "exec",
+			"program": "${workspaceFolder}/bin/fabricate",
+			"cwd": "${workspaceFolder}",
+			"env": {
+				"UNITY_USERNAME": "joachim.klahr@resolutiongames.com",
+				"UNITY_PASSWORD": "E*vVdksiu2E15~@w<ADUG.hRn",
+				"UNITY_SERIAL": "SC-2SAP-H6P6-9ABY-MCB9-C8B7"
+			},
+			"args": [
+				//"--ignore-default-packages",
+				//"--ignore-system-upgrade",
+				//"--ignore-system-update",
+				//"--no-cached-image",
+				//"--keep-running",
+				"--config",
+				"samples/hello-world.alpine.yaml"
+			]
+		}
+	]
+}
