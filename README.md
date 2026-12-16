@@ -51,7 +51,7 @@ $ curl http://localhost:2375/images/json
 
 ## Installation
 ```yaml
-$ git clone https://git.sr.ht:~/klahr/fabricate
+$ git clone https://github.com/klahr/fabricate
 $ cd fabricate
 $ make
 $ sudo make install
@@ -228,4 +228,4 @@ This project is licensed under the terms of the [GNU Affero General Public Licen
 You should have received a copy of the GNU Affero General Public License along with this project. If not, see [https://www.gnu.org/licenses/](https://www.gnu.org/licenses/).
 
 ## Maintainers
-[~klahr](https://sr.ht/~klahr)
+[~klahr](https://github.com/klahr)
